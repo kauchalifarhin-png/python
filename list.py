@@ -42,4 +42,5 @@ print(max(l2))
 print(min(l2))
 # 13.AVERAGE():RETURNS AVG FROM LIST
 print(sum(l2)/len(l2))
-
+c1="photosynthesis"
+print(c1.[0:4])

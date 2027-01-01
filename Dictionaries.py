@@ -17,3 +17,12 @@ print(dict1)
 # 6.UPDATE(): WE CAN ADD VALUES INSIDE THE LIST 
 print(dict1.update({"fruit":"pineapple"}))
 print(dict1)
+s1="photosynthesis"
+print(s1[0:5])
+print(s1[0:4])
+print(s1[0:11:2])
+print(s1[0:13:2])
+print(s1[0:13:3])
+print(s1[ :8])
+print(s1[4: ])
+print(s1[ : ])
